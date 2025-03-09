@@ -1,6 +1,7 @@
 ### All Documents for Deliverable 1
 
-1. - ### [Updated] Team Error404 Project Description __Only added what was changed
+1. - ### [Updated] Team Error404 Project Description 
+    (Only added what was changed)
 - https://docs.google.com/document/d/1RZ1p9B8OXlGDOqsB2NzXhzRdlh9aTo6DUoHYpXumGfE/edit?usp=sharing
 
 ![Screenshot 2025-03-08 195056](https://github.com/user-attachments/assets/849f2658-9ad7-429b-a77b-cb66932d2181)
