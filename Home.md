@@ -2,8 +2,9 @@ Welcome to the Team-Error 404 Wiki.
 
 
 All Files Worked on and Completed by the Team will be located here.
-Trello Link: https://trello.com/invite/b/67c0c8bd7bf618b82eb24cad/ATTI252087bae4cc64c9ec0a31d1755896b6FEEA45BF/team-error-404
-
+- Trello Link: https://trello.com/invite/b/67c0c8bd7bf618b82eb24cad/ATTI252087bae4cc64c9ec0a31d1755896b6FEEA45BF/team-error-404
+- Sprint Backlog: https://docs.google.com/spreadsheets/d/1xCv_YYm9ZbD8SAU9beQQYsFV29pXsdXP/edit?usp=sharing&ouid=112344364090865415253&rtpof=true&sd=true
+- Product Backlog: https://docs.google.com/spreadsheets/d/1pcJqBOYAKyGyKi4xkE7CvW_6GmnI8Uih/edit?usp=sharing&ouid=112344364090865415253&rtpof=true&sd=true
 ## Table of Contents:
 
  - Deliverable 0
