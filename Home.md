@@ -13,3 +13,7 @@ Table of Contents:
  5. Deliverable 0 User cases
 
 - Deliverable 1
+ 1. Updated Project Description
+ 2. Updated User Stories
+ 3. SRS Document
+ 4. Sprint Review Doc for Deliverable 1
