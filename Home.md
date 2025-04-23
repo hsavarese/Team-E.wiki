@@ -29,3 +29,9 @@ All Files Worked on and Completed by the Team will be located here.
 1. Use case description & Diagrams 
 2. Architecture Design Document  
 3. Sprint Review 2
+
+- Deliverable 3
+1. Domain Model
+2. Sprint Review
+3. TDD Evidence and features developed walkthrough video
+
