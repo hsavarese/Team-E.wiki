@@ -9,33 +9,33 @@ All Files Worked on and Completed by the Team will be located here.
 
 ## Table of Contents:
 
- Backups 
+ ### Backups 
 - Contain Documents before revision
 
- - Deliverable 0
+###  - Deliverable 0
  1. Communication Polices
  2. Problem Statement 1
  3. Problem Statement 2
  4. Deliverable 0 Project Description
  5. Deliverable 0 User cases
 
-- Deliverable 1
+### - Deliverable 1
  1. Updated Project Description
  2. Updated User Stories
  3. SRS Document
  4. Sprint Review Doc for Deliverable 1
 
-- Deliverable 2 
+### - Deliverable 2 
 1. Use case description & Diagrams 
 2. Architecture Design Document  
 3. Sprint Review 2
 
-- Deliverable 3
+### - Deliverable 3
 1. Domain Model
 2. Sprint Review
 3. TDD Evidence and features developed walkthrough video
 
-- Deliverable 4
+### - Deliverable 4
 1. Detailed Technical Design Document
 2. Usability Testing Document
 
