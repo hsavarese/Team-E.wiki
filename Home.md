@@ -35,3 +35,7 @@ All Files Worked on and Completed by the Team will be located here.
 2. Sprint Review
 3. TDD Evidence and features developed walkthrough video
 
+- Deliverable 4
+1. Detailed Technical Design Document
+2. Usability Testing Document
+
