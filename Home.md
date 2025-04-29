@@ -38,4 +38,5 @@ All Files Worked on and Completed by the Team will be located here.
 ### - Deliverable 4
 1. Detailed Technical Design Document
 2. Usability Testing Document
+3. New Versions of Application (Box's Fill Out)
 
