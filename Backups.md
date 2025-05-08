@@ -8,13 +8,9 @@
 
 ### Sprint Reviews
 
-- Deliverable 1 Sprint Review https://docs.google.com/document/d/1TcOwPSXPDpXUCOH7v4sC-Dog6FOAepAr/edit?usp=sharing&ouid=112344364090865415253&rtpof=true&sd=true
+- Sprint Review Document: https://docs.google.com/document/d/1kw6Ky3jkCTq6OroBGyvNvnmmY4DXLchD/edit?usp=sharing&ouid=112344364090865415253&rtpof=true&sd=true
 
-- Deliverable 2 Sprint Review https://docs.google.com/document/d/11NsWR9SCrqUbdiGAPQyFX2qWQvv_l9rS/edit?usp=sharing&ouid=112344364090865415253&rtpof=true&sd=true
 
-- Deliverable 3 Sprint Review https://docs.google.com/document/d/1oL-N_dWmXVufmoh3ok_nujEdIAA1Vz_S/edit?usp=sharing&ouid=112344364090865415253&rtpof=true&sd=true
-
-- Deliverable 4 Sprint Review https://docs.google.com/document/d/1kw6Ky3jkCTq6OroBGyvNvnmmY4DXLchD/edit?usp=sharing&ouid=112344364090865415253&rtpof=true&sd=true
 
 
 ### User Diagrams, Models, Descriptions
